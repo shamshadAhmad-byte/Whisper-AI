@@ -1,0 +1,29 @@
+appId: com.voiceflow.ai
+productName: VoiceFlow AI
+copyright: Copyright © 2026 VoiceFlow AI
+directories:
+  output: release
+  buildResources: assets
+files:
+  - dist/**/*
+  - electron/**/*
+  - assets/**/*
+  - package.json
+asarUnpack:
+  - node_modules/koffi/**/*
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: assets/icon.ico
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: VoiceFlow AI
